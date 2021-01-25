@@ -7,3 +7,6 @@ Implementing and learning Kubernetes in Local Setup and on-prem
 
 - [ ] [2. Scheduling ⏲](https://github.com/aditya109/learning-k8s/wiki/2.-Scheduling-%E2%8F%B2)
 
+- [ ] [3. Logging and Scheduling 📰](https://github.com/aditya109/learning-k8s/wiki/3.-Logging-and-Monitoring-%F0%9F%93%B0)
+
+
